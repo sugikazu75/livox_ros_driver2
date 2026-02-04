@@ -12,7 +12,7 @@ if(ROS_EDITION STREQUAL "ROS1")
   # Start livox_ros_driver2 project
   #---------------------------------------------------------------------------------------
   include(cmake/version.cmake)
-  project(livox_ros_driver2 VERSION ${LIVOX_ROS_DRIVER2_VERSION} LANGUAGES CXX)
+  project(livox_ros_driver2 VERSION ${LIVOX_ROS_DRIVER2_VERSION} LANGUAGES C CXX)
 
 
   # https://stackoverflow.com/questions/37621342/cmake-will-not-compile-to-c-11-standard
